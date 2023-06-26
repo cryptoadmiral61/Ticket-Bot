@@ -16,7 +16,7 @@ model tickets {
   id           Int     @id @default(autoincrement())
   channelid    String  @unique
   messageid    String  @unique
-  category     String  //@db.Text
+  category     String
   invited      String  @default("[]")
   reason       String
   creator      String
